@@ -1,0 +1,147 @@
+<!DOCTYPE html> 
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, iIssueial-scale=1.0">
+    <meta description="Form website for lab03">
+    <meta author="Allison Heath">
+    <meta keywords="HTML, CSS, LAB3, example">
+    <title>CWA - Help Desk Appointment</title>
+
+    <link rel="stylesheet" href="style.css"> <!-- Link to CSS -->
+    <style>
+        body {
+            margin: 20px;
+        }
+        h1 {
+            font-size: 330%;
+            margin: 0%;
+        }
+        label {
+            display: inline-block;
+            margin: 0px 0;
+        }
+    </style>
+
+</head>
+
+<a href="https://www.swinburne.edu.au/">
+    <img src="logo.png" alt="Swinburne University Logo" width="200">
+</a>
+<body>
+
+    <h1>CWA Help Desk Appointment</h1>
+    <p>The help desk is located in ATC620. Open 10:30 to 19:00, Monday to Friday</p>
+    <br>
+    <p>Check Blackboard for when CWA tutors will be there.</p>
+
+<fieldset>
+
+    <legend>
+        <p>Student Information</p>
+    </legend>
+
+    <form method="post" action="http:/mercury.swin.edu.au/it000000/formtest.php">        
+        <p>
+            <label for="studentID">Student ID:</label>
+            <input type="text" id="ID" name="ID" required>
+            <br><br>
+        </p>
+        <p>
+            <label for="email">Student Email:</label>
+            <input type="email" id="email" name="email" required>
+            <br><br>
+        </p>
+        <p>
+            <label for="firstname">First Name:</label>
+            <input type="text" maxlength="15" id="firstname" name="firstname" required>
+            <br><br>
+        </p>
+        <p>
+            <label for="lastname">Last Name:</label>
+            <input type="text" maxlength="15" id="lastname" name="lastname" required>
+            <br><br>
+        </p>
+
+</fieldset>
+<fieldset>
+
+    <legend>
+        <p>Unit Information</p>
+    </legend>
+
+    <p>
+        <label for="cos11">COS11</label>
+        <input type="radio" id="cos11" name="uIssue" value="HTML">
+    </p>
+    <p>
+        <label for="cos04">COS07</label>
+        <input type="radio" id="cos07" name="uIssue" value="COS100007">
+    </p>
+    <p>
+        <label for="cos07">COS04</label>
+        <input type="radio" id="cos04" name="Issue" value="COS100004">
+    </p>
+
+    <p>
+        <label for="tutors">Your Tutor:</label>
+        <select id="tutors" name="tutors">
+            <option value="razeen">razeen</option>
+            <option value="rahul">rahul</option>
+            <option value="nick">nick</option>
+            <option value="atie">Atie</option>
+        </select> 
+    </p>
+
+</fieldset>
+<fieldset>
+    <legend>
+        <p>Issue</p>
+    </legend>
+
+    <p>
+        <label for="html">HTML</label>
+        <input type="radio" id="html" name="Issue" value="html" checked>
+    </p>
+    <p>
+        <label for="css">CSS</label>
+        <input type="radio" id="css" name="Issue" value="css">
+    </p>
+    <p>
+        <label for="java">java</label>
+        <input type="radio" id="java" name="Issue" value="java">
+    </p>
+    <p>
+        <label for="php">php</label>
+        <input type="radio" id="php" name="Issue" value="php">
+    </p>
+    <p>
+        <label for="mysql">MySQL</label>
+        <input type="radio" id="mysql" name="Issue" value="mysql">
+    </p>
+
+    <p>
+    <label for="comments">Comments</label> 
+        <br>
+	<textarea id="comments" name="comments" rows="4" cols="40">
+        </textarea>
+	</p>
+
+</fieldset>
+    <p>
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset Form">
+    </p>
+
+</form>
+</body>
+</html>
+
+<!-- glossary 
+action - the URL where the form data will be sent when submitted
+for - associates a label with a form control
+type - specifies the type of input control
+id - a unique identifier for the form control
+name - the name of the form control, used to identify it in the submitted data
+required - indicates that the form control must be filled out before submitting the form
+-->
